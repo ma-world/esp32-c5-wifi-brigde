@@ -70,7 +70,6 @@ Only upload an ESP32-C5 application `.bin` file built for this partition layout.
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE) – free for noncommercial use.
-Commercial use requires prior written permission; please ask via a GitHub issue.
+MIT — see [LICENSE](LICENSE).
 
-This project is based on Espressif's example code, which is under `Unlicense OR CC0-1.0` (see the source headers). Those original parts remain available under these terms. The PolyForm license applies to the changes and additions made in this project from this license change onwards; earlier versions keep their previous terms.
+This project is based on Espressif's example code, which is under `Unlicense OR CC0-1.0` (see the source headers). Those original parts remain available under these terms. The MIT license applies to the changes and additions made in this project.
